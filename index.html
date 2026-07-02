@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy 5 Months Anniversary, My Love! ❤️</title>
+  <!-- Google Fonts for elegant typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <!-- FontAwesome Icons for clean controls -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Core stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Audio Element for background music -->
+  <audio id="bg-music" src="music.mp3" loop></audio>
+
+  <!-- Particle Container for floating hearts and sparkles -->
+  <div id="particle-container"></div>
+
+  <!-- Screen 1: Cover Page -->
+  <div id="cover-screen" class="screen active">
+    <div class="glass-card cover-card">
+      <div class="heart-pulse-wrapper">
+        <div class="pulse-heart"><i class="fa-solid fa-heart"></i></div>
+      </div>
+      <h1 class="romantic-title">Happy 5 Months Anniversary, My Love ❤️</h1>
+      <p class="subtitle">A digital walk through our beautiful memory lane. Our story awaits you...</p>
+      <button id="start-btn" class="romantic-btn">
+        <span>Open Our Story</span>
+        <i class="fa-solid fa-envelope-open-heart"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Screen 2: Slideshow Page -->
+  <div id="slideshow-screen" class="screen">
+    <!-- Blurred Collage Background (Dynamically Populated) -->
+    <div id="bg-collage"></div>
+    
+    <!-- Dark overlay to ensure active elements stand out -->
+    <div class="background-overlay"></div>
+
+    <!-- Active Polaroid Container -->
+    <div class="slideshow-container">
+      <div class="polaroid-wrapper">
+        <div id="polaroid-frame" class="polaroid-frame">
+          <div class="polaroid-image-wrapper">
+            <img id="active-photo" src="" alt="Our Memory">
+          </div>
+          <div class="polaroid-caption">
+            <span id="photo-caption-text">Us &bull; Memory #1</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quote Box below Polaroid -->
+      <div class="quote-wrapper">
+        <p id="quote-text" class="quote-text"></p>
+      </div>
+
+      <!-- Slideshow Navigation & Audio Controls -->
+      <div class="controls-container">
+        <!-- Progress Bar representing slide timer (18s) -->
+        <div class="progress-bar-container">
+          <div id="slide-progress" class="slide-progress"></div>
+        </div>
+
+        <div class="controls-row">
+          <!-- Slide Counter -->
+          <div class="counter-display">
+            <span id="current-slide-num">01</span> / <span id="total-slide-num">11</span>
+          </div>
+
+          <!-- Player buttons -->
+          <div class="nav-buttons">
+            <button id="prev-btn" class="nav-btn" aria-label="Previous Memory">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button id="play-pause-btn" class="nav-btn play-pause-btn" aria-label="Pause Slideshow">
+              <i class="fa-solid fa-pause"></i>
+            </button>
+            <button id="next-btn" class="nav-btn" aria-label="Next Memory">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+
+          <!-- Audio controls -->
+          <div class="audio-controls">
+            <button id="audio-toggle-btn" class="nav-btn" aria-label="Toggle Music">
+              <i class="fa-solid fa-volume-high"></i>
+            </button>
+            <button id="skip-to-end-btn" class="romantic-btn small-btn">
+              <span>Our Letter</span>
+              <i class="fa-solid fa-heart-circle-check"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Screen 3: Final Page -->
+  <div id="final-screen" class="screen">
+    <div class="glass-card final-card">
+      <div class="final-heart-wrapper">
+        <i class="fa-solid fa-heart final-heart"></i>
+      </div>
+      <h2 class="final-title">Five Months of Us</h2>
+      <p class="final-message">
+        "Thank you for being part of my happiest memories.<br>
+        I love you today, tomorrow, and forever. ❤️"
+      </p>
+      <div class="final-buttons">
+        <button id="replay-btn" class="romantic-btn outline-btn">
+          <i class="fa-solid fa-rotate-left"></i>
+          <span>Relive the Memories</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script Execution -->
+  <script src="script.js"></script>
+</body>
+</html>
